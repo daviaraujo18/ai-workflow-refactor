@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.schema.json",
+  "autoupdate": true,
+  "provider": {
+    "anthropic": {
+      "name": "Anthropic",
+      "env": [
+        "ANTHROPIC_API_KEY"
+      ]
+    }
+  },
+  "model": "anthropic/claude-sonnet-4-5"
+}
